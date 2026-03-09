@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Design System — Medical Professional Theme */
+
+@layer base {
+  :root {
+    /* Core palette — clean white with calm medical blues */
+    --background: 0 0% 99%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Medical blue — trustworthy, calm */
+    --primary: 204 80% 38%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 204 80% 94%;
+    --primary-glow: 204 70% 55%;
+
+    /* Soft teal-green accent */
+    --secondary: 172 45% 92%;
+    --secondary-foreground: 172 50% 22%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 172 45% 88%;
+    --accent-foreground: 172 50% 22%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 90%;
+    --input: 215 20% 90%;
+    --ring: 204 80% 38%;
+    --radius: 0.75rem;
+
+    /* Extended tokens */
+    --teal: 172 50% 40%;
+    --teal-light: 172 45% 92%;
+    --blue-soft: 210 40% 95%;
+    --blue-mid: 204 60% 88%;
+    --gold: 42 80% 52%;
+    --surface: 210 20% 97%;
+    --surface-2: 210 20% 93%;
+
+    /* Typography */
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px 0 hsl(215 25% 15% / 0.06), 0 1px 2px -1px hsl(215 25% 15% / 0.04);
+    --shadow-md: 0 4px 12px -2px hsl(215 25% 15% / 0.08), 0 2px 6px -2px hsl(215 25% 15% / 0.04);
+    --shadow-lg: 0 12px 32px -4px hsl(215 25% 15% / 0.10), 0 4px 12px -4px hsl(215 25% 15% / 0.06);
+    --shadow-blue: 0 8px 24px -4px hsl(204 80% 38% / 0.18);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 20% 95%;
+    --card: 215 28% 11%;
+    --card-foreground: 210 20% 95%;
+    --popover: 215 28% 11%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 204 75% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 20% 90%;
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 15% 55%;
+    --accent: 215 25% 20%;
+    --accent-foreground: 172 45% 70%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 204 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    line-height: 1.25;
+    font-weight: 600;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-6xl mx-auto px-6 py-20 md:px-10;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    @apply text-3xl md:text-4xl font-semibold text-foreground mb-3;
+  }
+
+  .section-subtitle {
+    @apply text-muted-foreground text-lg max-w-2xl;
+  }
+
+  .section-divider {
+    @apply h-0.5 w-14 bg-primary rounded-full mb-6;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground px-7 py-3 rounded-full font-medium text-sm tracking-wide
+      transition-all duration-300 hover:shadow-[var(--shadow-blue)] hover:scale-[1.03]
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50;
+  }
+
+  .btn-outline {
+    @apply border border-primary text-primary px-7 py-3 rounded-full font-medium text-sm tracking-wide
+      transition-all duration-300 hover:bg-primary hover:text-primary-foreground
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium text-foreground/70 hover:text-primary transition-colors duration-200 relative
+      after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary
+      after:transition-all after:duration-300 hover:after:w-full;
+  }
+
+  .star-filled {
+    @apply text-[hsl(var(--gold))];
+  }
+
+  .star-empty {
+    @apply text-muted-foreground/30;
+  }
+
+  .tag {
+    @apply inline-block bg-[hsl(var(--primary-light))] text-primary text-xs font-medium px-3 py-1 rounded-full;
+  }
+
+  .input-field {
+    @apply w-full border border-border rounded-lg px-4 py-3 text-sm bg-background
+      focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary
+      transition-all duration-200 placeholder:text-muted-foreground;
+  }
+}
