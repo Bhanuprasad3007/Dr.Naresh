@@ -4,61 +4,76 @@ import { Heart, Activity, Zap, Microscope, Brain, Shield, Pill, Stethoscope, Tre
 const specializations = [
   {
     icon: Heart,
-    title: "Cardiothoracic Surgery",
-    description: "Comprehensive surgical care for heart and lung conditions, including coronary artery bypass, aortic and valve surgeries, and congenital heart defect repair.",
+    title: "Heart & Lung Transplant",
+    description:
+      "Advanced surgical treatment for end-stage heart and lung diseases including heart and lung transplantation when conventional therapies are no longer effective.",
     color: "bg-[hsl(0_70%_95%)]",
     iconColor: "text-[hsl(0_70%_55%)]",
   },
   {
     icon: Activity,
-    title: "Off-Pump Coronary Artery Bypass (OPCAB)",
-    description: "Minimally invasive bypass surgery performed without a heart-lung machine, reducing recovery time and improving outcomes.",
+    title: "Coronary Artery Bypass Surgery",
+    description:
+      "A surgical procedure that restores blood flow to the heart by bypassing blocked coronary arteries using graft vessels.",
     color: "bg-primary-light",
     iconColor: "text-primary",
   },
   {
     icon: Zap,
-    title: "Total Arterial Revascularization",
-    description: "Advanced techniques for restoring blood flow to the heart using only arterial grafts for long-term durability.",
+    title: "Minimally Invasive Cardiac Surgery",
+    description:
+      "Advanced heart surgery performed through small incisions using specialized instruments for reduced pain, minimal scarring, and faster recovery.",
     color: "bg-[hsl(42_80%_52%/0.1)]",
     iconColor: "text-gold",
   },
   {
     icon: Shield,
-    title: "Minimal Access & Thoracoscopic Surgeries",
-    description: "Keyhole and video-assisted procedures for heart and thoracic conditions, reducing pain, scarring, and hospital stay.",
+    title: "Total Arterial Revascularisation Surgery",
+    description:
+      "A sophisticated coronary bypass technique using arterial grafts to restore blood flow to the heart with improved long-term durability.",
     color: "bg-teal-light",
     iconColor: "text-teal",
   },
   {
     icon: Microscope,
-    title: "Aortic Surgery",
-    description: "Surgical management of aortic aneurysms, dissections, and other complex aortic pathologies using advanced operative techniques.",
+    title: "Aortic Dissection Surgery",
+    description:
+      "Emergency surgical treatment for life-threatening tears in the aorta aimed at restoring normal blood flow and preventing complications.",
     color: "bg-primary-light",
     iconColor: "text-primary",
   },
   {
     icon: TrendingUp,
-    title: "Heart Transplantation & LVAD Surgery",
-    description: "Life-saving interventions for end-stage heart failure, including heart transplant and left ventricular assist device (LVAD) implantation.",
+    title: "Thoracic & Vascular Surgery",
+    description:
+      "Comprehensive surgical management of diseases affecting the chest and blood vessels including lung conditions and vascular disorders.",
     color: "bg-teal-light",
     iconColor: "text-teal",
   },
   {
     icon: Brain,
-    title: "Congenital Heart Defect Surgery",
-    description: "Repair of congenital heart anomalies in children and adults using both traditional and minimally invasive approaches.",
+    title: "Ventricular Assist Devices",
+    description:
+      "Mechanical pumps implanted to support heart function and blood circulation in patients with severe heart failure.",
     color: "bg-[hsl(0_70%_95%)]",
     iconColor: "text-[hsl(0_70%_55%)]",
   },
   {
     icon: Stethoscope,
-    title: "Post-Operative & Cardiac Rehabilitation",
-    description: "Structured recovery programs to optimize healing, improve heart function, and support long-term lifestyle modification.",
+    title: "Mechanical Circulatory Support & ECMO",
+    description:
+      "Advanced life-support technologies used in critical cardiac or respiratory failure to stabilize patients and support organ function.",
     color: "bg-[hsl(42_80%_52%/0.1)]",
     iconColor: "text-gold",
   },
-  
+  {
+    icon: Heart,
+    title: "Valvular Surgery",
+    description:
+      "Surgical repair or replacement of diseased heart valves to restore proper blood flow and improve cardiovascular function.",
+    color: "bg-primary-light",
+    iconColor: "text-primary",
+  }
 ];
 
 export default function Specializations() {

@@ -102,11 +102,10 @@ export default function BlogPost() {
           <FadeIn delay={0.2} className="mt-16 p-6 bg-surface rounded-2xl border border-border flex items-start gap-5">
             <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center shrink-0 text-primary-foreground font-display font-semibold text-lg">JC</div>
             <div>
-              <div className="font-semibold text-foreground">Dr. James Carter, MD, FACC</div>
-              <div className="text-xs text-muted-foreground mb-2">Director of Interventional Cardiology · New York Heart Institute</div>
+              <div className="font-semibold text-foreground">Dr. Naresh Kumar MBBS, MS, MCH</div>
+              <div className="text-xs text-muted-foreground mb-2">Cardiothoracic Surgeon practising at AIG Hospitals</div>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Board-certified cardiologist with 20+ years of experience. Harvard Medical School graduate and Fellow of the American College of Cardiology.
-              </p>
+                Senior Consultant Robotic and Minimally Invasive Cardiac Surgeon AIG Hospital.
             </div>
           </FadeIn>
         </div>

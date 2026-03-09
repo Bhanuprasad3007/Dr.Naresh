@@ -9,17 +9,54 @@ const timeline = [
 ];
 
 const education = [
-  { degree: "Fellowship — Advanced Cardiac Surgery & Minimally Invasive Techniques", institution: "Leipzig Heart Centre", year: "2014" },
-  { degree: "MCh — Cardiothoracic Surgery", institution: "Nizam's Institute of Medical Sciences", year: "2012" },
-  { degree: "MS — General Surgery", institution: "Ballari Medical College and Research Centre", year: "2008" },
+  {
+    degree: "MBBS",
+    institution: "JSS Medical College, Mysore (RGUHS, Bangalore)",
+    year: "2008"
+  },
+  {
+    degree: "MS — General Surgery",
+    institution: "Vijayanagara Institute of Medical Sciences, Bellary (RGUHS, Bangalore)",
+    year: "2012"
+  },
+  {
+    degree: "M.Ch — Cardiothoracic Surgery",
+    institution: "Nizam's Institute of Medical Sciences (NIMS), Hyderabad",
+    year: "2015"
+  },
+  {
+    degree: "Observership — Minimally Invasive Cardiac Surgery",
+    institution: "Leipzig Heart Centre, Germany",
+    year: "2018"
+  },
+  {
+    degree: "FARIS — Fellowship in Advanced Robotic and Innovative Surgery",
+    institution: "",
+    year: "2025"
+  }
 ];
 
 const awards = [
-  { title: "America's Top Doctors", org: "Castle Connolly", years: "2019–2024" },
-  { title: "Best Doctors in America", org: "Best Doctors Inc.", years: "2017–2024" },
-  { title: "Excellence in Patient Care Award", org: "New York Heart Institute", years: "2021" },
-  { title: "AHA Distinguished Scientist Award", org: "American Heart Association", years: "2018" },
-  { title: "Top Cardiologist — New York Magazine", org: "New York Magazine", years: "2015–2023" },
+  {
+    title: "Main Pulmonary Artery Aneurysm with Chronic Rheumatic Mitral Stenosis — A Case Report",
+    description:
+      "Published in the Indian Journal of Thoracic and Cardiovascular Surgery (March 2015, Volume 31, Issue 1, Pages 31–33). This report discusses the rare occurrence of a main pulmonary artery aneurysm associated with chronic rheumatic mitral stenosis and its surgical management."
+  },
+  {
+    title: "Patch Closure of Right Aortic Arch with Left-Sided Patent Ductus Arteriosus",
+    description:
+      "Featured in Images in Cardiothoracic Medicine and Surgery, Asian Cardiovascular & Thoracic Annals. The publication presents the surgical technique and clinical insights into managing a rare congenital cardiovascular anomaly."
+  },
+  {
+    title: "Pulmonary Carcinoid — A Descriptive Study",
+    description:
+      "A clinical descriptive study analyzing cases of pulmonary carcinoid tumors, focusing on diagnosis, surgical management, and outcomes in cardiothoracic surgical practice."
+  },
+  {
+    title: "Unravelling Extraluminal Coronary Stent Migration — Case Series of Complications and Management",
+    description:
+      "Submitted to the Indian Journal of Thoracic and Cardiovascular Surgery. This case series explores complications related to extraluminal coronary stent migration and discusses strategies used for effective clinical management."
+  }
 ];
 
 export default function About() {
@@ -130,31 +167,46 @@ export default function About() {
       </section>
 
       {/* Awards */}
-      <section className="py-16 bg-surface">
-        <div className="max-w-6xl mx-auto px-6 md:px-10">
-          <FadeIn className="mb-10">
-            <div className="flex items-center gap-3 mb-2">
-              <Award className="text-primary" size={22} />
-              <h2 className="font-display text-2xl font-semibold">Awards & Recognitions</h2>
+<section className="py-16 bg-surface">
+  <div className="max-w-6xl mx-auto px-6 md:px-10">
+
+    <FadeIn className="mb-10">
+      <div className="flex items-center gap-3 mb-2">
+        <Award className="text-primary" size={22} />
+        <h2 className="font-display text-2xl font-semibold">
+          Publications
+        </h2>
+      </div>
+    </FadeIn>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
+      {awards.map((award, i) => (
+        <FadeIn key={award.title} delay={i * 0.08} className="h-full">
+          
+          <div className="bg-card rounded-xl p-5 border border-border flex gap-4 shadow-sm h-full">
+
+            <div className="w-10 h-10 rounded-xl bg-[hsl(42_80%_52%/0.12)] flex items-center justify-center shrink-0">
+              <Award size={18} className="text-gold" />
             </div>
-          </FadeIn>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {awards.map((award, i) => (
-              <FadeIn key={award.title} delay={i * 0.08}>
-                <div className="bg-card rounded-xl p-5 border border-border flex items-start gap-4 shadow-sm">
-                  <div className="w-10 h-10 rounded-xl bg-[hsl(42_80%_52%/0.12)] flex items-center justify-center shrink-0">
-                    <Award size={18} className="text-gold" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-sm text-foreground">{award.title}</h4>
-                    <p className="text-xs text-muted-foreground mt-0.5">{award.org} · {award.years}</p>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
+
+            <div className="flex flex-col">
+              <h4 className="font-semibold text-sm text-foreground">
+                {award.title}
+              </h4>
+
+              <p className="text-sm text-muted-foreground mt-1 leading-relaxed">
+                {award.description}
+              </p>
+            </div>
+
           </div>
-        </div>
-      </section>
+
+        </FadeIn>
+      ))}
+    </div>
+
+  </div>
+</section>
     </div>
   );
 }
